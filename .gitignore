@@ -1,11 +1,14 @@
 # Resolution Calculator by Steve Lasmin
 # https://boosty.to/stevelasmin
 
-# Python
+# Python & Packaging
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
+*.egg-info/
+build/
+dist/
 
 # Environments
 .env
@@ -22,3 +25,8 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
+Desktop.ini
+
+# Releases & Logs
+*.zip
+*.log
